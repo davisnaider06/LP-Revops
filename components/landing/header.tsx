@@ -46,10 +46,14 @@ export function Header() {
         </nav>
 
         <div className="hidden items-center gap-4 md:flex">
-          <Button variant="ghost" className="text-sm text-muted-foreground">
-            Entrar
-          </Button>
-          <Button className="text-sm">Solicitar Demo</Button>
+          <Link href="https://rev-ops-saa-s.vercel.app/login" target="_blank">
+            <Button variant="ghost" className="text-sm text-muted-foreground">
+              Entrar
+            </Button>
+          </Link>
+          <Link href="https://wa.me/5512991015266" target="_blank">
+            <Button className="text-sm">Solicitar Demo</Button>
+          </Link>
         </div>
 
         <button
